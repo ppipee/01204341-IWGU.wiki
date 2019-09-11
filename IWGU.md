@@ -4,7 +4,11 @@ Trip planners and discover the attractions
 
 ## Epics
 #### 1. Discover attractions
+Search an interesting attraction
+Filter and sort the search results 
 
 #### 2. Customize your own trip planner 
+Create a new planner
+
 #### 3. Choose the travel insurance 
 
