@@ -15,4 +15,10 @@ Trip planners and discover the attractions
 
 #### 3. Choose the travel insurance
 * Recommend a suitable travel insurance 
-
+---
+## Member
+* Chanya Pookkatat 6010502527
+* Jiratcha Vittayachiwa 6010502517
+* Asamabhorm Deewarat 6010502748 
+* Kittapon Junsupakul 6010504651
+* Chutchawin Thaengthong 6010504686
