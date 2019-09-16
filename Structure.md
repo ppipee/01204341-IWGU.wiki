@@ -1,4 +1,5 @@
-# Product
+# Plan
+## Product
 #### personas, UI flows
 #### design principle + pattern
 #### unit testing + cucumber
